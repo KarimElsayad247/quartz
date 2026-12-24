@@ -1,0 +1,7 @@
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@quartz-community/obsidian-flavored-markdown@2.6.3'
+  - '@quartz-community/syntax-highlighting@3.0.1'
+  - fire-opal@2.1.0
